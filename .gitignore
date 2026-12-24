@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pdf
+*.zip
+improved/inputs/
+improved/stub/
+improved/stub-output/
